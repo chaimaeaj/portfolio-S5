@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Projet — Chaimae Ajam</title>
+  <style>
+    :root { --accent: #6b5b95; --bg: #f7f7fb; --card: #ffffff; }
+    body {
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+      background: var(--bg);
+      margin: 0;
+      color: #222;
+    }
+    header {
+      background: linear-gradient(90deg, var(--accent), #9b7ec6);
+      color: white;
+      padding: 20px 16px;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 16px; }
+    nav {
+      display: flex; gap: 12px; flex-wrap: wrap;
+      justify-content: center; margin-top: 10px;
+    }
+    nav a {
+      color: rgba(255,255,255,0.95);
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-weight: 500;
+    }
+    nav a:hover { background: rgba(255,255,255,0.1); }
+    section {
+      background: var(--card);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(22,22,50,0.06);
+      margin-top: 40px;
+      text-align: center;
+    }
+    h1, h2 { text-align: center; }
+    a.projet {
+      display: inline-block;
+      background: var(--accent);
+      color: white;
+      padding: 12px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    a.projet:hover { background: #9b7ec6; }
+    footer {
+      text-align: center;
+      color: #666;
+      font-size: 0.9rem;
+      margin-top: 40px;
+      padding-bottom: 20px;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Projet Final</h1>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="travaux.html">Mes travaux</a>
+        <a href="competences.html">Compétences</a>
+        <a href="projet.html">Projet</a>
+        <a href="notes.html">Notes de cours</a>
+        <a href="certifs.html">Certifications</a>
+        <a href="ressources.html">Ressources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>Mon Projet de fin de semestre</h2>
+      <p>Ce projet a été réalisé dans le cadre du module <strong>Introduction aux systèmes d'information (S5)</strong>.</p>
+      <p>Il s'agit d'un site web que j'ai conçu et développé pour présenter mes travaux et mes apprentissages.</p>
+
+      <p style="margin-top: 30px;">
+        🔗 <a class="projet" href="#" target="_blank">Voir mon projet final</a>
+      </p>
+
+      <p style="color:#555; margin-top:20px;"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Chaimae Ajam — Portfolio S5 MIAGE</p>
+  </footer>
+</body>
+</html>
